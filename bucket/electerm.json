@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/electerm/electerm/releases/download/v6.5.8/electerm-6.5.8-win-x64-portable.tar.gz",
+            "url": "https://gh-proxy.org/https://github.com/electerm/electerm/releases/download/v6.5.8/electerm-6.5.8-win-x64-portable.tar.gz",
             "hash": "bf172cff4c6877fb1badf3ba181821a5c96f31a05a187714dfef0d5b6873185c",
             "extract_dir": "electerm-6.5.8-win-x64-portable"
         }
@@ -24,7 +24,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/electerm/electerm/releases/download/v$version/electerm-$version-win-x64-portable.tar.gz",
+                "url": "https://gh-proxy.org/https://github.com/electerm/electerm/releases/download/v$version/electerm-$version-win-x64-portable.tar.gz",
                 "extract_dir": "electerm-$version-win-x64-portable"
             }
         }
